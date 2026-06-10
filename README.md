@@ -1,104 +1,97 @@
-# Travelora
+# ✈️ AI-Powered Full-Stack Trip Planner
 
-Travelora is a modern travel planning and exploration web application designed to help users discover destinations, plan trips, and manage travel experiences seamlessly.
-
-Built with:
-
-* React
-* Vite
-* Zustand
-* TailwindCSS
-
-## Features
-
-* Explore popular travel destinations
-* Search and discover places
-* Responsive modern UI
-* State management using Zustand
-* Fast development with Vite
-* Smooth user experience with TailwindCSS
-* Modular and scalable architecture
-
-## Tech Stack
-
-| Technology       | Purpose          |
-| ---------------- | ---------------- |
-| React            | Frontend UI      |
-| Vite             | Build tool       |
-| Zustand          | State management |
-| TailwindCSS      | Styling          |
-| React Router DOM | Routing          |
+> _A modern travel planner that helps you create intelligent, personalized travel itineraries using AI, real-time place data, and a beautiful, responsive UI._
 
 ---
 
-## Installation
+## 👨‍💻 Author
 
-Clone the repository:
-
-```bash
-git clone https://github.com/yourusername/Travelora.git
-```
-
-Navigate into the project:
-
-```bash
-cd Travelora
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
+**Developed by: [K Ajay](https://github.com/Clean1Code)**  
+💬 _Feel free to connect, suggest features, report bugs, or collaborate!_  
 
 ---
 
-## Build for Production
+## 🌐 Live Preview
 
-```bash
-npm run build
-```
-
-Preview production build:
-
-```bash
-npm run preview
-```
+🔗 **[👉 Try the Live App]()**  
+_Deployed via Vercel. Optimized for mobile and desktop._
 
 ---
 
-## Folder Structure
+## 🚀 Features
 
-```text
-src/
-├── components/
-├── pages/
-├── store/
-├── assets/
-├── App.jsx
-└── main.jsx
-```
+- 🤖 **AI-Powered Itineraries**  
+  Generate personalized travel plans using Google Generative AI based on location, dates, and preferences.
+
+- 🏨 **Hotel Suggestions with Images**  
+  Find top-rated hotels using Google Places API, with real-time data including photos, reviews, and maps.
+
+- 📍 **Dynamic Destination Data**  
+  Access rich metadata for places including attractions, ticket prices, and travel time.
+
+- 🔐 **Google OAuth Authentication**  
+  Users can securely log in using their Google accounts.
+
+- 💾 **Persistent User Data**  
+  Trips and preferences are stored in Firebase Firestore for easy retrieval and update.
+
+- 🎨 **Beautiful & Responsive UI**  
+  Clean, accessible design built with TailwindCSS that works across devices.
+
+- 🧠 **Smart Suggestions**  
+  Includes hints for restaurants, local activities, and offbeat locations.
+
+- 🕓 **Itinerary Timeline**  
+  View structured day-by-day plans with time slots and estimated durations.
 
 ---
 
-## Future Plans
+## 💻 Tech Stack
 
-* AI-based travel recommendations
-* Hotel and flight integration
-* Interactive maps
-* User authentication
-* Trip sharing and collaboration
-* Booking system integration
-* Wishlist and saved destinations
+### Frontend
+- ⚛️ **React** – For building dynamic UI components  
+- 🎨 **TailwindCSS** – Utility-first framework for responsive design  
+- 🔁 **Axios** – For handling async API calls
+
+### Backend & Services
+- 🧠 **Google Generative AI API** – For personalized, intelligent recommendations  
+- 🗺️ **Google Places API** – Real-time data for places, landmarks, hotels, and photos  
+- 🔥 **Firebase Firestore** – Cloud-hosted NoSQL database  
+- 🔐 **Firebase Authentication** – Google Sign-In for secure access  
+- 🌍 **Vercel** – Hosting and deployment platform  
 
 ---
 
-## License
+## 🧭 App Overview
 
-MIT License
+This app allows travelers to enter their trip details and receive AI-generated itineraries complete with suggestions for places to visit, stay, and explore. The data is fetched in real-time, ensuring relevance and accuracy. Each itinerary is saved per user, enabling them to return anytime and modify or reuse plans.
+
+---
+
+## 🔮 Future Improvements
+
+- 🗺️ **Interactive Google Map View** – Visualize all trip stops on a dynamic map  
+- 📆 **Sync with Google Calendar** – Add your trip plan directly to your calendar  
+- 📄 **Export Itinerary as PDF** – Share or print your travel plans easily  
+- 🧳 **Packing Checklist Generator** – Auto-generate items to pack based on location/weather  
+- 👨‍👩‍👧‍👦 **Trip Sharing Feature** – Share trips with family, friends, or groups  
+- 🔔 **Real-Time Weather Forecasts** – Display weather during the planned travel dates  
+- 🌐 **Multi-language Support (i18n)** – For non-English speakers  
+- 📱 **Progressive Web App (PWA)** – Offline mode and mobile install support
+
+---
+
+## 🛠️ Prerequisites
+
+Before running locally, ensure the following:
+
+- [Node.js](https://nodejs.org/) & npm installed
+- A [Firebase Project](https://firebase.google.com/):  
+  - Enable **Firestore** and **Google Authentication**
+  - Copy your Firebase config keys
+- API Keys from [Google Cloud Console](https://console.cloud.google.com/) for:
+  - **Google Generative AI**
+  - **Google Places API**
+
+---
+
