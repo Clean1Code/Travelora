@@ -51,6 +51,7 @@ function CreateTrip() {
       }
     }).then((resp)=>{
       console.log(resp);
+      console.log("Here");
       localStorage.setItem('user', JSON.stringify(resp.data));
       setOpenDialog(false);
       generateTrip();
