@@ -8,7 +8,7 @@ import { getFirestore } from "firebase/firestore";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyASHZ-mDeAXpiZlvV_rjHsndK_N3aFcjUo",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: "travelora-c392c.firebaseapp.com",
   projectId: "travelora-c392c",
   storageBucket: "travelora-c392c.firebasestorage.app",
